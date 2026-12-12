@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101512">
+  <title>RADIX — Tecnologia para negócios</title>
+  <style>
+    :root{--bg:#0b100e;--panel:#121a16;--text:#f4f7f4;--muted:#aab7ae;--green:#7ce0a2;--line:#26352c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{padding:22px 0;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .logo{font-size:25px;font-weight:800;letter-spacing:3px}.logo span{color:var(--green)}nav{display:flex;gap:22px;color:var(--muted);font-size:14px}
+    .hero{padding:90px 0 76px;background:radial-gradient(ellipse at 80% 15%,#1c3b2a 0,transparent 48%)}
+    .tag{color:var(--green);font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(42px,7vw,72px);line-height:1.04;max-width:800px;margin:18px 0}
+    h1 span{color:var(--green)}.lead{color:var(--muted);max-width:650px;font-size:18px}
+    .btn{display:inline-block;margin-top:22px;padding:13px 20px;background:var(--green);color:#07110b;border-radius:8px;font-weight:700}
+    section{padding:65px 0}.section-title{font-size:clamp(28px,4vw,40px);margin:0 0 12px}.sub{color:var(--muted);max-width:680px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:23px}
+    .card h3{margin:0 0 8px;color:var(--green)}.card p{margin:0;color:var(--muted)}
+    .steps{counter-reset:step}.step{border-left:2px solid var(--green);padding:2px 0 18px 18px;margin:18px 0}
+    .step strong{display:block;font-size:18px}.contact{background:var(--panel);border:1px solid var(--line);padding:28px;border-radius:16px}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}
+    @media(max-width:650px){nav{display:none}.hero{padding:65px 0 55px}section{padding:48px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#">RAD<span>IX</span></a><nav><a href="#solucoes">Soluções</a><a href="#processo">Como funciona</a><a href="#contato">Contato</a></nav></div></header>
+<main>
+  <section class="hero"><div class="wrap"><div class="tag">Tecnologia aplicada aos negócios</div>
+    <h1>Seu negócio pode <span>ir mais longe.</span></h1>
+    <p class="lead">Criamos soluções digitais, automações e ferramentas inteligentes para ajudar empresas a trabalhar melhor, atender bem e crescer com organização.</p>
+    <a class="btn" href="#contato">Conheça a RADIX</a>
+  </div></section>
+  <section id="solucoes"><div class="wrap"><div class="tag">O que fazemos</div><h2 class="section-title">Soluções para cada necessidade</h2><p class="sub">Cada negócio tem seus próprios desafios. A RADIX desenvolve soluções de acordo com a realidade e os objetivos de cada cliente.</p>
+    <div class="grid">
+      <article class="card"><h3>Inteligência artificial</h3><p>Assistentes e agentes de IA para apoiar tarefas, atendimento e organização.</p></article>
+      <article class="card"><h3>Sites e plataformas</h3><p>Sites institucionais, páginas de divulgação, catálogos e plataformas digitais.</p></article>
+      <article class="card"><h3>Automação e sistemas</h3><p>Fluxos de trabalho, registros, pedidos, agendamentos e integrações.</p></article>
+      <article class="card"><h3>Atendimento</h3><p>Organização de dúvidas, solicitações e contatos com encaminhamento para pessoas.</p></article>
+      <article class="card"><h3>Gestão e organização</h3><p>Painéis, relatórios e ferramentas para acompanhar processos e informações.</p></article>
+      <article class="card"><h3>Marketing e crescimento</h3><p>Conteúdo, presença digital e acompanhamento de resultados.</p></article>
+      <article class="card"><h3>Desenvolvimento sob medida</h3><p>Aplicações, scripts, integrações e ferramentas personalizadas.</p></article>
+      <article class="card"><h3>Infraestrutura</h3><p>Configuração, manutenção, atualizações e acompanhamento técnico.</p></article>
+    </div>
+  </div></section>
+  <section id="processo"><div class="wrap"><div class="tag">Nosso processo</div><h2 class="section-title">Da ideia à solução</h2><div class="steps">
+    <div class="step"><strong>1. Entender</strong><span class="sub">Conhecemos o negócio, os objetivos e o problema a resolver.</span></div>
+    <div class="step"><strong>2. Planejar</strong><span class="sub">Definimos uma solução adequada, suas etapas e prioridades.</span></div>
+    <div class="step"><strong>3. Desenvolver</strong><span class="sub">Construímos e testamos a solução com acompanhamento.</span></div>
+    <div class="step"><strong>4. Evoluir</strong><span class="sub">Ajustamos e melhoramos conforme as necessidades mudam.</span></div>
+  </div></div></section>
+  <section id="contato"><div class="wrap"><div class="contact"><div class="tag">Vamos conversar</div><h2 class="section-title">Conte o que seu negócio precisa.</h2><p class="sub">Estamos preparando nossos canais oficiais de atendimento. Em breve, você poderá falar diretamente com a RADIX por aqui.</p></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 RADIX. Tecnologia e soluções digitais.</div></footer>
+</body></html>
